@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nadaahmed10974.github.io/makkah_sewage_Service/sitemap.xml
